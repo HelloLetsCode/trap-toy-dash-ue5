@@ -1,0 +1,32 @@
+# Unreal Engine 5.9 generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IDE & compiler files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj*
+*.xcworkspace
+*.xcodeproj
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Local Steam developer token
+steam_appid.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
