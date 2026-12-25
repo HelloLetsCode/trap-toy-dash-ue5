@@ -56,10 +56,12 @@
 | `Docs/01_3D_Gauntlet_Design_Blueprint.md` | 完整 3D 賽道、*Orcs Must Die!* 表面吸附規則、三局盃賽計分、異變、12 座陷阱、四層色彩與 Steam 路線圖 |
 | `Docs/02_Character_IP_and_Monetization.md` | 方案 C 角色設計、防侵權紅線、6 大換裝插槽與道德營利策略（零 P2W／零抽卡） |
 | `Docs/03_UE5_Migration_and_Architecture_Guide.md` | Godot 原型轉 UE 5.9 類別對照表、單位換算（`2m -> 200cm`）、材質與 2060 Super 最佳化指南 |
+| `Docs/04_Godot_V2_Lessons_and_QA_Backlog.md` | Godot V2 視覺基準截圖、70%／30% 核心教訓、V1→V2 踩坑清單與 4 項 UE 5.9 待解 P2 改善點 |
 | `DesignAssets/ConceptArt/` | 6 張視覺與角色概念圖（主視覺、玩法吸附視角、方案 A–D 角色設定，供 Unreal Canvas / Meshy 參考） |
 | `DesignAssets/Fonts/` | SIL OFL 1.1 開源可商用重磅圓體：`GenSenRounded2TW-H.otf` / `GenSenRounded2TW-B.otf` |
 | `DesignAssets/UI/` | 3D 擠出立體 Logo（`logo_trap_toy_dash.png`）與 16 張透明 3D Cycles 圖示（`icons/*.png`） |
 | `DesignAssets/Textures/` | 3 張 512×512 無縫抱枕倒角地磚貼圖（`tile_ivory_albedo.png`、`tile_slate_albedo.png`、`tile_normal.png`） |
 | `DesignAssets/PrototypeModels_GLB/` | 35 件舊原型 `.glb` 模型（僅供尺寸、關卡比例與插槽參考，不作為最終美術） |
+| `DesignAssets/PrototypeScreens_V2/` | 4 張 Godot V2 實機截圖（主選單、部署吸附、競速、即時 3D 頒獎台），作為 UE 5.9 必須超越的視覺底線 |
 | `ReferencePrototype/godot_reference/` | 已通過 874 項邏輯斷言驗證的 6 支參考腳本（多語系字典、三局盃賽計分、賽道 1 佈局、跳躍物理參數、陷阱冷卻與狀態機） |
 | `.agents/skills/` | 5 套針對 UE 5.9 升級的專屬技能：`game-art-ui-director`、`game-feel-physics-engineer`、`gameplay-retention-architect`、`qa-experience-verifier`、`steam-monetization-strategist` |

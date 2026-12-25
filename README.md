@@ -51,17 +51,18 @@ git pull origin main
 
 在 Antigravity App 新對話視窗直接複製貼上：
 
-> 請先閱讀 `AGENTS.md` 與 `Docs/03_UE5_Migration_and_Architecture_Guide.md`，並透過 Unreal MCP 唯讀檢查目前開啟的 UE 5.9 專案狀態、可用工具集數量與目前關卡的主要 Actor，同時截取一張視埠畫面確認連線正常。確認無誤後，請依據里程碑 M1 向我回報接下來的實作步驟，先不要修改任何現有資產。
+> 請先閱讀 `AGENTS.md`、`Docs/03_UE5_Migration_and_Architecture_Guide.md` 與 `Docs/04_Godot_V2_Lessons_and_QA_Backlog.md`，並透過 Unreal MCP 唯讀檢查目前開啟的 UE 5.9 專案狀態、可用工具集數量與目前關卡的主要 Actor，同時截取一張視埠畫面確認連線正常。確認無誤後，請依據里程碑 M1 向我回報接下來的實作步驟，先不要修改任何現有資產。
 
 ---
 
 ## 5. 儲存庫內容總覽
 
-- **`Docs/`**：3 份完整規格書（3D 賽道與陷阱藍圖、方案 C 角色與道德營利、Godot -> UE 5.9 遷移與架構指南）
+- **`Docs/`**：4 份完整規格與避坑書（3D 賽道與陷阱藍圖、方案 C 角色與道德營利、Godot -> UE 5.9 遷移與架構指南、Godot V2 視覺基準與 QA 避坑清單）
 - **`DesignAssets/ConceptArt/`**：6 張風格與角色概念圖（供 Unreal Canvas / Meshy 轉製高質感 3D 模型）
 - **`DesignAssets/Fonts/`**：SIL OFL 1.1 開源重磅圓體（`GenSenRounded2TW-H.otf` / `GenSenRounded2TW-B.otf`）
 - **`DesignAssets/UI/`**：3D 擠出立體 Logo 與 16 張透明 3D Cycles 渲染圖示（陷阱、獎盃、生肖頭像）
 - **`DesignAssets/Textures/`**：3 張 512×512 無縫抱枕地磚貼圖與法線圖
 - **`DesignAssets/PrototypeModels_GLB/`**：35 件舊版原型 `.glb`（僅供比例、碰撞尺寸與灰盒佈局參考）
+- **`DesignAssets/PrototypeScreens_V2/`**：4 張 Godot V2 實機截圖（UE 5.9 必須明顯超越的視覺底線）
 - **`ReferencePrototype/godot_reference/`**：6 支已通過 874 項斷言驗證的參考腳本（多語系字典、三局盃賽計分、賽道 1 佈局、跳躍物理曲線、陷阱冷卻與狀態機）
 - **`.agents/`**：`mcp_config.json` 與 5 套 UE 5.9 專屬開發 Skills
